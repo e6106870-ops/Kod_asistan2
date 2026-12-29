@@ -1,0 +1,27 @@
+while True:
+    print("\n--- ANA MENÜ ---")
+    print("1 - Sepet ve İndirim Hesaplama")
+    print("2 - Sistem Durum Raporu")
+    print("3 - Çıkış")
+
+    secim = input("Seçiminiz: ").strip()
+
+    if secim == "1":
+        tutar = float(input("Sepet tutarı: "))
+        yas = int(input("Yaşınız: "))
+
+        if yas >= 18 or tutar > 500:
+            print("İndirim:", tutar * 0.10, "TL")
+        else:
+            print("İndirim hakkı yok.")
+
+    elif secim == "2":
+        print("Sistem durumu: Aktif")
+        print("Tüm modüller çalışıyor.")
+
+    elif secim == "3":
+        print("Program kapatılıyor.")
+        break
+
+    else:
+        print("Hatalı seçim! Tekrar deneyin.")
